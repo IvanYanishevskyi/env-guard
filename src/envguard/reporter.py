@@ -4,8 +4,8 @@ from rich.rule import Rule
 from rich.table import Table
 from rich import box
 from rich.text import Text
-from models import CheckResult, Status
-from runner import RunReport
+from envguard.models import CheckResult, Status
+from envguard.runner import RunReport
 
 console = Console()
 

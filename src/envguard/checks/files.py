@@ -1,6 +1,6 @@
 from __future__ import annotations
 from pathlib import Path
-from models import CheckResult, FileCheck, Status
+from envguard.models import CheckResult, FileCheck, Status
 
 
 def check_file(spec: FileCheck) -> CheckResult:

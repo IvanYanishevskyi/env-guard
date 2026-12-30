@@ -3,9 +3,9 @@ from pathlib import Path
 from typing import Optional
 import typer
 from rich.console import Console
-from loader import ConfigError, find_config, load_config
-from reporter import print_report
-from runner import run_checks
+from envguard.loader import ConfigError, find_config, load_config
+from envguard.reporter import print_report
+from envguard.runner import run_checks
 
 app = typer.Typer(name="envguard",
                   help="Pre-flight environment checks. Like Pydantic, but for your infra.",

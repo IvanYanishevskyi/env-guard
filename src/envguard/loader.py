@@ -2,7 +2,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Union
 import yaml
-from models import (
+from envguard.models import (
     EnvGuardConfig, EnvVarCheck, FileCheck, HttpEndpointCheck, TcpPortCheck,
 )
 

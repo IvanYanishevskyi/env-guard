@@ -1,6 +1,6 @@
 from __future__ import annotations
 import socket
-from models import CheckResult, Status, TcpPortCheck
+from envguard.models import CheckResult, Status, TcpPortCheck
 
 
 def check_tcp_port(spec: TcpPortCheck) -> CheckResult:

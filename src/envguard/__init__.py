@@ -1,8 +1,8 @@
-from models import (
+from envguard.models import (
     CheckResult, EnvGuardConfig, EnvVarCheck,
     FileCheck, HttpEndpointCheck, Status, TcpPortCheck,
 )
-from runner import RunReport, run_checks
+from envguard.runner import RunReport, run_checks
 
 __version__ = "0.1.0"
 __all__ = [

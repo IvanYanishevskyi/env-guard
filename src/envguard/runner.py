@@ -1,10 +1,10 @@
 from __future__ import annotations
 from dataclasses import dataclass, field
-from checks.env import check_env_var
-from checks.files import check_file
-from checks.http import check_http_endpoint
-from checks.tcp import check_tcp_port
-from models import CheckResult, EnvGuardConfig, Status
+from envguard.checks.env import check_env_var
+from envguard.checks.files import check_file
+from envguard.checks.http import check_http_endpoint
+from envguard.checks.tcp import check_tcp_port
+from envguard.models import CheckResult, EnvGuardConfig, Status
 
 
 @dataclass

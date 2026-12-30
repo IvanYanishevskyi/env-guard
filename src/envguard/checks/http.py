@@ -1,7 +1,7 @@
 from __future__ import annotations
 import requests
 from requests.exceptions import ConnectionError, SSLError, Timeout
-from models import CheckResult, HttpEndpointCheck, Status
+from envguard.models import CheckResult, HttpEndpointCheck, Status
 
 
 def check_http_endpoint(spec: HttpEndpointCheck) -> CheckResult:

@@ -1,6 +1,6 @@
 from __future__ import annotations
 import os
-from models import CheckResult, EnvVarCheck, Status
+from envguard.models import CheckResult, EnvVarCheck, Status
 
 
 def _validate_format(value: str, rule: str) -> tuple[bool, str]:
