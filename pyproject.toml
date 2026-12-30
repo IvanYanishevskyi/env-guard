@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "env-guard-checker"
-version = "0.1.3"
+version = "0.1.9"
 authors = [{name="Ivan"}]
 description = "Pre-flight environment checks. Like Pydantic, but for your infra."
 readme = "readme_pypi.md"
@@ -40,7 +40,7 @@ dev = [
 ]
 
 [project.scripts]
-envguard = "cli:app"
+envguard = "envguard.cli:app"
 
 [project.urls]
 Homepage = "https://github.com/IvanYanishevskyi/env-guard"
@@ -48,4 +48,4 @@ Issues = "https://github.com/IvanYanishevskyi/env-guard"
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["*"]
+include = ["envguard*"]
